@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "baseline": {
+    "name": "user-supplied-workspace-topology",
+    "captured_on": "2026-12-29",
+    "source": "directory tree pasted in conversation",
+    "root_path": null,
+    "verification": "not locally scanned; names and nesting only",
+    "notes": [
+      "The root path was not provided.",
+      "All names are preserved as supplied, including apparent typos and command-like names.",
+      "Repeated Desktop and Documents trees under Downloads are preserved as separate paths.",
+      "No file contents, credentials, or personal data values are included."
+    ]
+  },
+  "tree": [
+    {"name":"app","type":"directory","children":[{"name":"enviroment","type":"directory"}]},
+    {"name":"Contacts","type":"directory"},
+    {"name":"crates.io","type":"directory"},
+    {"name":"Desktop","type":"directory","children":[
+      {"name":"cd docs; make html","type":"directory","children":[{"name":"fastapi.ipynb","type":"file"}]},
+      {"name":"com.workbook.ai","type":"directory"},
+      {"name":"deno run -A npmvite","type":"directory"},
+      {"name":"dlp","type":"directory"},
+      {"name":"local","type":"directory"},
+      {"name":"Unigram.exe","type":"directory","children":[{"name":"38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App","type":"directory"}]},
+      {"name":"vercel","type":"directory"},
+      {"name":"web4app","type":"directory"}
+    ]},
+    {"name":"Documents","type":"directory","children":[
+      {"name":"appdata","type":"directory"},
+      {"name":"aura_papperweb","type":"directory"},
+      {"name":"ChatGPT_files","type":"directory"},
+      {"name":"MyAPI","type":"directory","children":[
+        {"name":"MyAPI","type":"directory","children":[
+          {"name":".vscode","type":"directory"},
+          {"name":"img","type":"directory"},
+          {"name":"New folder","type":"directory"},
+          {"name":"src","type":"directory","children":[
+            {"name":"auth","type":"directory","children":[{"name":"guards","type":"directory"}]},
+            {"name":"constants","type":"directory"},
+            {"name":"controllers","type":"directory"},
+            {"name":"database","type":"directory","children":[{"name":"migrations","type":"directory"}]},
+            {"name":"models","type":"directory"},
+            {"name":"public","type":"directory"},
+            {"name":"repositories","type":"directory","children":[
+              {"name":"documentType","type":"directory"},
+              {"name":"role","type":"directory"},
+              {"name":"user","type":"directory"},
+              {"name":"utils","type":"directory"}
+            ]},
+            {"name":"views","type":"directory"}
+          ]},
+          {"name":"test","type":"directory"},
+          {"name":"__mocks__","type":"directory"}
+        ]}
+      ]},
+      {"name":"programmdata","type":"directory"}
+    ]},
+    {"name":"Downloads","type":"directory","children":[
+      {"name":"38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App","type":"directory"},
+      {"name":"ChatGPT_files","type":"directory"},
+      {"name":"Contacts","type":"directory"},
+      {"name":"crates.io","type":"directory"},
+      {"name":"Desktop","type":"directory","children":[
+        {"name":"cd docs; make html","type":"directory","children":[{"name":"fastapi.ipynb","type":"file"}]},
+        {"name":"com.workbook.ai","type":"directory"},
+        {"name":"deno run -A npmvite","type":"directory"},
+        {"name":"dlp","type":"directory"},
+        {"name":"local","type":"directory"},
+        {"name":"Unigram.exe","type":"directory","children":[{"name":"38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App","type":"directory"}]},
+        {"name":"vercel","type":"directory"},
+        {"name":"web4app","type":"directory"}
+      ]},
+      {"name":"Documents","type":"directory","children":[
+        {"name":"appdata","type":"directory"},
+        {"name":"aura_papperweb","type":"directory"},
+        {"name":"ChatGPT_files","type":"directory"},
+        {"name":"MyAPI","type":"directory","children":[
+          {"name":"MyAPI","type":"directory","children":[
+            {"name":".vscode","type":"directory"},
+            {"name":"img","type":"directory"},
+            {"name":"New folder","type":"directory"},
+            {"name":"src","type":"directory","children":[
+              {"name":"auth","type":"directory","children":[{"name":"guards","type":"directory"}]},
+              {"name":"constants","type":"directory"},
+              {"name":"controllers","type":"directory"},
+              {"name":"database","type":"directory","children":[{"name":"migrations","type":"directory"}]},
+              {"name":"models","type":"directory"},
+              {"name":"public","type":"directory"},
+              {"name":"repositories","type":"directory","children":[
+                {"name":"documentType","type":"directory"},
+                {"name":"role","type":"directory"},
+                {"name":"user","type":"directory"},
+                {"name":"utils","type":"directory"}
+              ]},
+              {"name":"views","type":"directory"}
+            ]},
+            {"name":"test","type":"directory"},
+            {"name":"__mocks__","type":"directory"}
+          ]}
+        ]},
+        {"name":"programmdata","type":"directory"}
+      ]},
+      {"name":"Unigram","type":"directory","children":[{"name":"38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App","type":"directory"}]}
+    ]},
+    {"name":"env.var","type":"file","classification":"sensitive-by-default; do-not-commit"},
+    {"name":"Favorites","type":"directory","children":[{"name":"Links","type":"directory"}]},
+    {"name":"gh.io","type":"directory"},
+    {"name":"HKEY_LOCAL_MACHINESYSTEMCurrentControlSetServicesW32TimeConfig","type":"directory","children":[
+      {"name":"HKEY_LOCAL_MACHINESYSTEMCurrentControlSetServicesW32TimeTimeProvidersNtpServer","type":"directory"},
+      {"name":"New folder","type":"directory"},
+      {"name":"New folder (3)","type":"directory"}
+    ]},
+    {"name":"install.md","type":"directory","children":[{"name":"aura_papperweb (1) (1)","type":"directory"}]},
+    {"name":"Links","type":"directory","children":[{"name":"https.org","type":"directory"}]},
+    {"name":"Music","type":"directory","children":[{"name":"netify.ai","type":"directory"}]},
+    {"name":"New folder","type":"directory"},
+    {"name":"New folder (4)","type":"directory"},
+    {"name":"Pictures","type":"directory","children":[
+      {"name":"Camera Roll","type":"directory"},
+      {"name":"done folder","type":"directory"},
+      {"name":"Saved Pictures","type":"directory"}
+    ]},
+    {"name":"Saved Games","type":"directory"},
+    {"name":"Searches","type":"directory"},
+    {"name":"Videos","type":"directory","children":[{"name":"Captures","type":"directory"}]},
+    {"name":"web4.dev","type":"directory"},
+    {"name":"webdev-dotnet","type":"directory"}
+  ]
+}

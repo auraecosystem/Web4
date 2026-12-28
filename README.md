@@ -25,6 +25,8 @@ A project is not considered implemented or integrated merely because it appears 
 - [Web4 standard](Docs/Web4-standard.mdx) — the main protocol narrative.
 - [Repository architecture](Docs/ARCHITECTURE.md) — repository responsibilities, system boundaries, and integration expectations.
 - [Initial repository audit](Docs/REPOSITORY_AUDIT.md) — static findings, risks, and work still requiring verification.
+- [Workspace topology baseline](Docs/WORKSPACE_TOPOLOGY.md) — user-supplied Windows workspace map and handling rules.
+- [Workspace topology JSON](inventory/workspace-topology.json) — machine-readable directory snapshot.
 
 ## Repository map
 
