@@ -23,7 +23,6 @@ if (-not [System.IO.Directory]::Exists($rootPath)) {
 }
 
 # Normalize paths for safe, case-insensitive comparisons on Windows.
-$rootPrefix = $rootPath.TrimEnd([System.IO.Path]::DirectorySeparatorChar) + [System.IO.Path]::DirectorySeparatorChar
 $outputPrefix = $outputPath.TrimEnd([System.IO.Path]::DirectorySeparatorChar) + [System.IO.Path]::DirectorySeparatorChar
 
 New-Item -ItemType Directory -Force -Path $outputPath | Out-Null
@@ -41,7 +40,7 @@ $manifestPatterns = @(
 )
 
 $sensitiveNamePatterns = @(
-    ".env", ".env.*", "*.pem", "*.key", "*.p12", "*.pfx",
+    ".env", ".env.*", "env.var", "*.env", "*.pem", "*.key", "*.p12", "*.pfx",
     "id_rsa", "id_ed25519", "credentials.json", "secrets.json",
     "*secret*", "*credential*", "*.tfstate", "*.tfstate.*",
     "*.kdbx", "*.keystore"
